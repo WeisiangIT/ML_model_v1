@@ -5,7 +5,7 @@ import uvicorn
 from pydantic import BaseModel
 from pycaret.regression import load_model, predict_model
 from supabase import create_client, Client
-supabase_url = "https://ycimfxsnhtqakxqaknmj.supabase.co"
+supabase_url = "nil"
 supabase_key = "nil"
 
 # Initialize the Supabase clien
